@@ -1,5 +1,5 @@
 ---
-draft: true
+#draft: true
 title: Europe Magic Wand
 brand: emw
 transport: btle
